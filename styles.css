@@ -1,0 +1,51 @@
+.bg-biblio {
+    background: url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f") no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Cinzel Decorative', serif !important;
+}
+
+.titulo-hollow {
+    font-family: 'Cinzel Decorative', serif;
+    text-shadow: 0 0 5px #000, 0 0 10px #2e2e2e;
+    font-size: 3rem;
+    font-weight: 900;
+    color: #e6d5b8;
+    letter-spacing: 2px;
+}
+
+.leyenda {
+    color: #e6d5b8;
+    background: rgba(0,0,0,0.55);
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'Cinzel Decorative', serif;
+    margin-bottom: 20px;
+}
+
+.card-biblioteca {
+    background: rgba(20,20,20,0.88);
+    border: 2px solid #d4af37;
+    border-radius: 18px;
+    box-shadow: 0 0 15px #000;
+    color: #e9e1d5;
+}
+
+.btn-biblio {
+    background: #8b6b3f;
+    border: 2px solid #d4af37;
+    color: #fff;
+    font-family: 'Cinzel Decorative', serif;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.btn-biblio:hover {
+    background: #d4af37;
+    color: #000;
+}
+
+label {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
